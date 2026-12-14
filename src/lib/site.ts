@@ -16,3 +16,8 @@ export const navLinks = [
     { label: "Admissions", href: "/admissioms" },
     { label: "Contact", href: "/contact" },
 ];
+
+export function getWhatsAppLink(message: string) {
+    const text = message ? `?text=${encodeURIComponent(message)}` : "";
+    return `https://wa.me/${siteConfig.whatsapp}${text}`;
+}
