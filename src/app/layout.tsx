@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fredoka, Nunito_Sans } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/site";
+import Navbar from "@/components/layout/Navbar";
 
 const fredoka = Fredoka({
     subsets: ["latin"],
@@ -31,7 +32,10 @@ export default function RootLayout({
             lang="en"
             className={`${fredoka.variable} ${nunitoSans.variable}`}
         >
-            <body className="antialiased">{children}</body>
+            <body className="antialiased">
+                <Navbar />
+                {children}
+            </body>
         </html>
     );
 }

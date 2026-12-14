@@ -7,3 +7,12 @@ export const siteConfig = {
     whatsapp: "[WhatsApp number in international format, e.g. 27XXXXXXXXX]",
     email: "[Email address]",
 };
+
+export const navLinks = [
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Programs", href: "/programs" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "Admissions", href: "/admissioms" },
+    { label: "Contact", href: "/contact" },
+];
